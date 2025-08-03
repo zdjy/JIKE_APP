@@ -1,0 +1,1 @@
+<view><view class="upload" bindtap="{{a}}"> 上传图片 </view><image wx:for="{{b}}" wx:for-item="item" wx:key="a" src="{{item.b}}"></image><view class="friend" bindtap="{{c}}" style="margin-top:30px"> friend </view></view>

@@ -1,0 +1,20 @@
+{
+  "pages": [
+    "pages/signin/signin",
+    "pages/signup/signup",
+    "pages/index/index",
+    "pages/search/search",
+    "pages/addUserHome/addUserHome",
+    "pages/userDetails/userDetails",
+    "pages/requestHome/requestHome",
+    "pages/chatPage/chatPage",
+    "pages/test/test"
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "uni-app",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  },
+  "usingComponents": {}
+}

@@ -1,0 +1,136 @@
+/* 水平间距 */
+/* 水平间距 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.top-bar.data-v-07dfaff6 {
+  position: fixed;
+  top: 0;
+  z-index: 11;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding-top: var(--status-bar-height);
+  width: 100%;
+  height: 88rpx;
+  background: #ffffff;
+  box-shadow: 0px 0.5px 0px 0px rgba(0, 0, 0, 0.1);
+}
+.top-bar .top-bar-left.data-v-07dfaff6 {
+  margin-left: 32rpx;
+}
+.top-bar .top-bar-left image.data-v-07dfaff6 {
+  width: 48rpx;
+  height: 48rpx;
+}
+.top-bar .top-bar-center.data-v-07dfaff6 {
+  margin-left: 263rpx;
+}
+.top-bar .top-bar-center text.data-v-07dfaff6 {
+  font-family: PingFangSC-Regular;
+  font-size: 40rpx;
+  color: #272832;
+  font-weight: 600;
+}
+.details-list-box.data-v-07dfaff6 {
+  width: 100%;
+  padding-top: 170rpx;
+}
+.details-list-box .details-list .details-list-item.data-v-07dfaff6 {
+  display: flex;
+  align-items: center;
+}
+.details-list-box .details-list .details-list-item .slot-header.data-v-07dfaff6 {
+  font-family: PingFangSC-Regular;
+  font-size: 32rpx;
+  color: #272832;
+  font-weight: 400;
+  display: flex;
+  align-items: center;
+}
+.details-list-box .details-list .details-list-item .slot-body.data-v-07dfaff6 {
+  margin-left: 32rpx;
+  font-family: PingFangSC-Regular;
+  font-size: 32rpx;
+  color: rgba(39, 40, 50, 0.6);
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+}
+.details-list-box .details-list .details-list-item .avater-container.data-v-07dfaff6 {
+  width: 108rpx;
+  height: 108rpx;
+  border-radius: 20rpx;
+}
+.details-list-box .details-list .details-list-item .avater-container .avater-img.data-v-07dfaff6 {
+  width: 100%;
+  height: 100%;
+  border-radius: 20rpx;
+}
+.popup-box .popup-button.data-v-07dfaff6 {
+  position: fixed;
+  bottom: 30rpx;
+  left: 55rpx;
+  display: flex;
+  padding-top: 36rpx;
+}
+.popup-box .popup-button .no.data-v-07dfaff6 {
+  width: 320rpx;
+}
+.popup-box .popup-button .yes.data-v-07dfaff6 {
+  background-color: #ffe431;
+  width: 320rpx;
+}
+.popup-box .box-item.data-v-07dfaff6 {
+  width: 100%;
+  height: 500rpx;
+  background-color: #fff;
+}
+.popup-box .box-item .input-box.data-v-07dfaff6 {
+  padding-top: 30rpx;
+}
+.popup-box .box-item .input-box .input.data-v-07dfaff6 {
+  background-color: #f3f4f6;
+  border-radius: 30rpx;
+  margin: 0 auto;
+}
+.popup-box .box-item .sex-input-box.data-v-07dfaff6 {
+  padding-top: 100rpx;
+  display: flex;
+  align-items: center;
+}
+.popup-box .box-item .sex-input-box .sex-input.data-v-07dfaff6 {
+  background-color: #fff;
+}
+.logOut.data-v-07dfaff6 {
+  margin-top: 350rpx;
+}
+.logOut .logOut-button.data-v-07dfaff6 {
+  color: #ff5d5b;
+}
+.data-v-07dfaff6 .uni-data-checklist .checklist-group {
+  justify-content: space-evenly;
+  align-items: center;
+}
+.data-v-07dfaff6 .uni-data-checklist .checklist-group .checklist-box .radio__inner {
+  width: 55rpx;
+  height: 55rpx;
+}
+.data-v-07dfaff6 .uni-data-checklist .checklist-group .checklist-box .checklist-content .checklist-text {
+  font-size: 45rpx;
+}
+.data-v-07dfaff6 .uni-list-item__content-title {
+  font-family: PingFangSC-Regular;
+  font-size: 32rpx;
+  color: #272832;
+  font-weight: 400;
+}

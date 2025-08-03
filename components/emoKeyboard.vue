@@ -1,0 +1,98 @@
+<template>
+	<view v-if="show" class="con">
+		<swiper :current="index" class="con" @change="change" :indicator-dots="true">
+			<swiper-item v-for="(item, index) in emojiList" :key="index">
+				<view class="list-box">
+					<view class="list" v-for="(itemc, indexc) in item" :key="indexc" @click="select(itemc)">
+						{{ itemc }}
+					</view>
+				</view>
+			</swiper-item>
+		</swiper>
+		<view class="del" @tap="delMsg()">
+			<image class="del-img" src="../static/del.png" mode="widthFix"></image>
+		</view>
+	</view>
+</template>
+
+<script>
+	export default {
+		data() {
+			return {
+				index: 0,
+				chunkSize: 58, //每页最多58个表情
+			};
+		},
+		props: {
+			show: {//显示隐藏
+				type: Boolean,
+				default: false
+			},
+			data: {//表情包数据
+				type: Array,
+				default: []
+			}
+		},
+		computed: {
+			emojiList() { //二维数组 每页58个
+				let result = [];
+				for (let i = 0; i < this.data.length; i += this.chunkSize) {
+					let chunk = this.data.slice(i, i + this.chunkSize);
+					result.push(chunk);
+				}
+				return result;
+			},
+		},
+		methods: {
+			select(item) {
+				this.$emit('change', item);
+				console.log('emoji',item);
+			},
+			change(e) {
+				this.index = e.detail.current;
+				console.log('emoji-e',e);
+			},
+			delMsg() {
+				this.$emit('delMsg');
+			}
+		}
+	}
+</script>
+
+<style>
+	.con {
+		height: 490rpx;
+		background: #EDEDED;
+		position: relative;
+	}
+
+	.list-box {
+		display: flex;
+		flex-wrap: wrap;
+	}
+
+	.list {
+		height: 75rpx;
+		width: 10%;
+		text-align: center;
+		line-height: 75rpx;
+		font-size: 50rpx;
+	}
+
+	.del {
+		width: 120rpx;
+		height: 75rpx;
+		background: #fff;
+		position: absolute;
+		right: 10rpx;
+		bottom: 40rpx;
+		border-radius: 10rpx;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+	}
+
+	.del-img {
+		width: 60rpx;
+	}
+</style>

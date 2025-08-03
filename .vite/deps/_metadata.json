@@ -1,0 +1,13 @@
+{
+  "hash": "2150fa7b",
+  "browserHash": "81dbd4d8",
+  "optimized": {
+    "@hyoga/uni-socket.io": {
+      "src": "../../node_modules/@hyoga/uni-socket.io/dist/uni-socket.io.js",
+      "file": "@hyoga_uni-socket__io.js",
+      "fileHash": "cef88450",
+      "needsInterop": true
+    }
+  },
+  "chunks": {}
+}

@@ -1,0 +1,195 @@
+/* 水平间距 */
+/* 水平间距 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.uni-card[data-v-ae4bee67] {
+  margin: 10px;
+  padding: 0 8px;
+  border-radius: 4px;
+  overflow: hidden;
+  font-family: Helvetica Neue, Helvetica, PingFang SC, Hiragino Sans GB, Microsoft YaHei, SimSun, sans-serif;
+  background-color: #fff;
+  flex: 1;
+}
+.uni-card .uni-card__cover[data-v-ae4bee67] {
+  position: relative;
+  margin-top: 10px;
+  flex-direction: row;
+  overflow: hidden;
+  border-radius: 4px;
+}
+.uni-card .uni-card__cover .uni-card__cover-image[data-v-ae4bee67] {
+  flex: 1;
+}
+.uni-card .uni-card__header[data-v-ae4bee67] {
+  display: flex;
+  border-bottom: 1px #DCDCDC solid;
+  flex-direction: row;
+  align-items: center;
+  padding: 10px;
+  overflow: hidden;
+}
+.uni-card .uni-card__header .uni-card__header-box[data-v-ae4bee67] {
+  display: flex;
+  flex: 1;
+  flex-direction: row;
+  align-items: center;
+  overflow: hidden;
+}
+.uni-card .uni-card__header .uni-card__header-avatar[data-v-ae4bee67] {
+  width: 40px;
+  height: 40px;
+  overflow: hidden;
+  border-radius: 5px;
+  margin-right: 10px;
+}
+.uni-card .uni-card__header .uni-card__header-avatar .uni-card__header-avatar-image[data-v-ae4bee67] {
+  flex: 1;
+  width: 40px;
+  height: 40px;
+}
+.uni-card .uni-card__header .uni-card__header-content[data-v-ae4bee67] {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex: 1;
+  overflow: hidden;
+}
+.uni-card .uni-card__header .uni-card__header-content .uni-card__header-content-title[data-v-ae4bee67] {
+  font-size: 15px;
+  color: #3a3a3a;
+}
+.uni-card .uni-card__header .uni-card__header-content .uni-card__header-content-subtitle[data-v-ae4bee67] {
+  font-size: 12px;
+  margin-top: 5px;
+  color: #909399;
+}
+.uni-card .uni-card__header .uni-card__header-extra[data-v-ae4bee67] {
+  line-height: 12px;
+}
+.uni-card .uni-card__header .uni-card__header-extra .uni-card__header-extra-text[data-v-ae4bee67] {
+  font-size: 12px;
+  color: #909399;
+}
+.uni-card .uni-card__content[data-v-ae4bee67] {
+  padding: 10px;
+  font-size: 14px;
+  color: #6a6a6a;
+  line-height: 22px;
+}
+.uni-card .uni-card__actions[data-v-ae4bee67] {
+  font-size: 12px;
+}
+.uni-card--border[data-v-ae4bee67] {
+  border: 1px solid #DCDCDC;
+}
+.uni-card--shadow[data-v-ae4bee67] {
+  position: relative;
+  box-shadow: 0 1px 8px 1px rgba(165, 165, 165, 0.2);
+}
+.uni-card--full[data-v-ae4bee67] {
+  margin: 0;
+  border-left-width: 0;
+  border-left-width: 0;
+  border-radius: 0;
+}
+.uni-card--full[data-v-ae4bee67]:after {
+  border-radius: 0;
+}
+.uni-ellipsis[data-v-ae4bee67] {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+/* 水平间距 */
+/* 水平间距 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.content[data-v-7c4de349] {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 0.625rem;
+}
+.top-bar[data-v-7c4de349] {
+  position: fixed;
+  top: 0;
+  z-index: 11;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding-top: var(--status-bar-height);
+  width: 100%;
+  height: 2.75rem;
+  background: #ffffff;
+  box-shadow: 0px 0.5px 0px 0px rgba(0, 0, 0, 0.1);
+}
+.top-bar .top-bar-left[data-v-7c4de349] {
+  margin-left: 1rem;
+}
+.top-bar .top-bar-left uni-image[data-v-7c4de349] {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+.top-bar .top-bar-center[data-v-7c4de349] {
+  margin-left: 6.875rem;
+}
+.top-bar .top-bar-center uni-text[data-v-7c4de349] {
+  font-family: PingFangSC-Regular;
+  font-size: 1.25rem;
+  color: #272832;
+  font-weight: 600;
+}
+.request-main[data-v-7c4de349] {
+  width: 100%;
+  padding-top: 4.0625rem;
+}
+.request-main .request-info[data-v-7c4de349] {
+  overflow: hidden;
+}
+.request-main .request-button[data-v-7c4de349] {
+  display: flex;
+  margin-top: 0.9375rem;
+}
+.request-main .request-button uni-button[data-v-7c4de349] {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 6.25rem;
+  height: 1.875rem;
+  font-size: 1rem;
+  border: none;
+}
+.request-main .request-button .request-button-agree[data-v-7c4de349] {
+  background: #ffe431;
+  border-radius: 0.9375rem;
+  font-weight: 600;
+}
+.request-main .request-button .request-button-reject[data-v-7c4de349] {
+  background: #FEECEB;
+  border-radius: 0.9375rem;
+  font-weight: 600;
+  color: #ff5d5b;
+}

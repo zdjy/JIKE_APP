@@ -1,0 +1,102 @@
+/* 水平间距 */
+/* 水平间距 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.content.data-v-bfeccbf4 {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 20rpx;
+}
+.top-bar.data-v-bfeccbf4 {
+  position: fixed;
+  top: 0;
+  z-index: 11;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding-top: var(--status-bar-height);
+  width: 100%;
+  height: 88rpx;
+  background: #ffffff;
+}
+.top-bar .top-bar-right.data-v-bfeccbf4 {
+  display: flex;
+  padding-right: 32rpx;
+}
+.top-bar .top-bar-right text.data-v-bfeccbf4 {
+  font-family: PingFangSC-Medium;
+  font-size: 36rpx;
+  color: #272832;
+  font-weight: 500;
+}
+.logo.data-v-bfeccbf4 {
+  display: flex;
+  margin-top: 180rpx;
+}
+.logo image.data-v-bfeccbf4 {
+  display: flex;
+  width: 192rpx;
+  height: 92rpx;
+}
+.main.data-v-bfeccbf4 {
+  width: calc(100% - 106rpx);
+}
+.main .login-text.data-v-bfeccbf4 {
+  font-family: PingFangSC-Medium;
+  font-size: 56rpx;
+  color: #272832;
+  font-weight: 500;
+  margin-top: 54rpx;
+}
+.main .login-explain.data-v-bfeccbf4 {
+  font-family: PingFangSC-Regular;
+  font-size: 40rpx;
+  color: rgba(39, 40, 50, 0.4);
+  font-weight: 400;
+  margin-top: 14rpx;
+}
+.main .login-form.data-v-bfeccbf4 {
+  margin-top: 50rpx;
+}
+.data-v-bfeccbf4 .is-input-border {
+  border: none;
+  border-bottom: 2px solid rgba(39, 40, 50, 0.4);
+}
+.data-v-bfeccbf4 .uni-easyinput__content-input {
+  font-family: AvenirNext-Medium;
+  font-size: 36rpx;
+  color: #272832;
+  font-weight: 500;
+  height: 100rpx;
+}
+.data-v-bfeccbf4 .uni-easyinput__placeholder-class {
+  color: rgba(39, 40, 50, 0.4);
+  font-size: 28rpx;
+}
+.submint-button.data-v-bfeccbf4 {
+  margin-top: 110rpx;
+  width: 520rpx;
+  height: 96rpx;
+  background-color: #ffe431;
+  box-shadow: 0px 50px 32px -36px rgba(255, 228, 49, 0.4);
+  border-radius: 48px;
+}
+.submint-button text.data-v-bfeccbf4 {
+  font-family: PingFangSC-Medium;
+  font-size: 32rpx;
+  color: #272832;
+  font-weight: 500;
+}
